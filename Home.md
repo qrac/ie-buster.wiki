@@ -1,9 +1,9 @@
 ## Test
 
-- [IE Buster - Test Version](https://codepen.io/qrac/pen/XPrRax)
-- [IE Buster - Test Version 2](https://codepen.io/qrac/pen/oPvQez)
-- [IE Buster - Test Version 3](https://codepen.io/qrac/pen/gdPEKY)
-- [UA CrossBrowser Test](https://codepen.io/qrac/pen/OoMGWb)
+- CodePenでインブラウザデザイン：[IE Buster - Test Version](https://codepen.io/qrac/pen/XPrRax)
+- npmライブラリとして動くかチェック：[IE Buster - Test Version 2](https://codepen.io/qrac/pen/oPvQez)
+- UAではなくMSInputMethodContextで実装：[IE Buster - Test Version 3](https://codepen.io/qrac/pen/gdPEKY)
+- そもそもUAはブラウザ判定してるのかチェック：[UA CrossBrowser Test](https://codepen.io/qrac/pen/OoMGWb)
 
 ## Reference
 
@@ -15,6 +15,8 @@
 ### JavaScript
 
 - [Internet Explorerを判定してアラートを表示し、モダンブラウザへ誘導する方法（PHP版 / JS版） | WEMO](https://wemo.tech/1611)
+- [使用してるブラウザを判定したい - Qiita](https://qiita.com/sakuraya/items/33f93e19438d0694a91d)
+- [JavaScriptでUserAgentを使った判別をする | cly7796.net](http://cly7796.net/wp/javascript/make-a-determination-using-the-useragent-in-javascript/)
 
 ### Text
 
