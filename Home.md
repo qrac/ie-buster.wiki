@@ -1,6 +1,7 @@
 ## Demo
 
 - 最新版リリース用フル表示デモ：[IE Buster](https://codepen.io/qrac/full/gdPNXN/)
+- 最新版リリース用エディット：[IE Buster](https://codepen.io/qrac/pen/gdPNXN)
 
 ## Test
 
