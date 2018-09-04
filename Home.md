@@ -8,12 +8,12 @@
 - CodePenでインブラウザデザイン：[IE Buster - Test Version](https://codepen.io/qrac/pen/XPrRax)
 - npmライブラリとして動くかチェック：[IE Buster - Test Version 2](https://codepen.io/qrac/pen/oPvQez)
 - UAではなくMSInputMethodContextで実装：[IE Buster - Test Version 3](https://codepen.io/qrac/pen/gdPEKY)
-- MSInputMethodContext＋古い書き方：[IE Buster - Test Version 4](https://codepen.io/qrac/pen/JaXreE)
 - UAで軽量化：[IE Buster - Test Version 5](https://codepen.io/qrac/pen/gdWdze)
 
 ## Verification
 
 - そもそもUAはブラウザ判定してるのかチェック：[UA CrossBrowser Test](https://codepen.io/qrac/pen/OoMGWb)
+- MSInputMethodContext＋古い書き方：[IE Buster - Test Version 4](https://codepen.io/qrac/pen/JaXreE)
 
 ## Reference
 
