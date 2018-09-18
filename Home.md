@@ -1,14 +1,17 @@
-## Demo
+## Quick Test
 
 - 最新版フル表示：[IE Buster](https://codepen.io/qrac/full/gdPNXN/)
 - 最新版エディット表示：[IE Buster](https://codepen.io/qrac/pen/gdPNXN)
+
+## Develop
+
+- コード修正時のテスト：[IE Buster - Develop](https://codepen.io/qrac/pen/gdWdze)
 
 ## Test
 
 - CodePenでインブラウザデザイン：[IE Buster - Test Version](https://codepen.io/qrac/pen/XPrRax)
 - npmライブラリとして動くかチェック：[IE Buster - Test Version 2](https://codepen.io/qrac/pen/oPvQez)
 - UAではなくMSInputMethodContextで実装：[IE Buster - Test Version 3](https://codepen.io/qrac/pen/gdPEKY)
-- UAで軽量化：[IE Buster - Test Version 5](https://codepen.io/qrac/pen/gdWdze)
 
 ## Verification
 
