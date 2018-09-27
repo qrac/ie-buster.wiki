@@ -8,11 +8,6 @@
 - コード修正時のテスト：[IE Buster - Develop](https://codepen.io/qrac/pen/gdWdze)
 - コード修正時のテスト2：[IE Buster - Develop 2](https://codepen.io/qrac/pen/MPgezv)
 
-## Verification
-
-- そもそもUAはブラウザ判定してるのかチェック：[UA CrossBrowser Test](https://codepen.io/qrac/pen/OoMGWb)
-- MSInputMethodContext＋古い書き方：[IE Buster - Test Version 4](https://codepen.io/qrac/pen/JaXreE)
-
 ## Reference
 
 ### Detail
