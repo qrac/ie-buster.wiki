@@ -13,6 +13,7 @@
 ### Detail
 
 - [Internet Explorer の今後について – Japan IE Support Team Blog](https://blogs.technet.microsoft.com/jpieblog/2018/07/18/internet-explorer-support/)
+- [Yahoo!セキュリティセンター | セキュリティ強化のお知らせ](https://security.yahoo.co.jp/news/tls12.html)
 
 ### UI
 
